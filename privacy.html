@@ -19,9 +19,9 @@
 
   <h2>Information we process</h2>
   <ul>
-    <li><strong>On-device study data:</strong> exam date, daily goal, practice answers, bookmarks, streaks, mock results, and preferences. Stored locally using on-device storage (e.g. UserDefaults / app sandbox).</li>
-    <li><strong>Optional notifications:</strong> if you enable a study reminder, iOS schedules a local notification. We do not send push notifications from our servers.</li>
-    <li><strong>Purchases:</strong> subscriptions and lifetime unlocks are processed by Apple through StoreKit / App Store. We do not receive your full payment card details. Apple may provide us with purchase receipts/entitlement status necessary to unlock features.</li>
+    <li><strong>On-device study data:</strong> exam date, daily goal, practice answers, bookmarks, streaks, mock results, and preferences. Stored locally using on-device storage (e.g. UserDefaults / app sandbox on iOS, SharedPreferences on Android).</li>
+    <li><strong>Optional notifications:</strong> if you enable a study reminder, iOS or Android schedules a local notification on your device. We do not send push notifications from our servers.</li>
+    <li><strong>Purchases:</strong> subscriptions and lifetime unlocks are processed by Apple through StoreKit / App Store. We do not receive your full payment card details. Apple may provide us with purchase receipts/entitlement status necessary to unlock features. On Android, purchases are processed by Google Play Billing; Google handles payment details and the app only checks your purchase status on the device.</li>
     <li><strong>Support email:</strong> if you email us, we receive the content of your message and your email address to respond.</li>
   </ul>
 
@@ -37,7 +37,7 @@
   <p>Where GDPR/UK GDPR applies: processing is based on contract/performance (providing the app you purchased), legitimate interests (security, support), and consent (optional notifications).</p>
 
   <h2>Data retention</h2>
-  <p>On-device data remains until you delete the app or reset progress. Support emails are retained as long as needed to resolve your request. Purchase records are governed by Apple.</p>
+  <p>On-device data remains until you delete the app or reset progress. Support emails are retained as long as needed to resolve your request. Purchase records are governed by Apple (iOS) or Google (Android).</p>
 
   <h2>Children</h2>
   <p>The app is intended for adult learners and professional study. It is not directed at children under 13.</p>
@@ -47,7 +47,7 @@
     <li>Disable reminders in Settings</li>
     <li>Reset progress in Settings</li>
     <li>Delete the app to remove local data</li>
-    <li>Manage subscriptions in your Apple ID settings</li>
+    <li>Manage subscriptions in your Apple ID settings (iOS) or in Google Play → Payments &amp; subscriptions (Android)</li>
   </ul>
 
   <h2>Contact</h2>
